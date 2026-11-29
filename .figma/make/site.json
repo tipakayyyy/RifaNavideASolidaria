@@ -1,0 +1,10 @@
+{
+  "description": "Promotes a Christmas raffle supporting a girls’ school in Ancón, Peru, with prize details, participation steps, and WhatsApp ticket registration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
